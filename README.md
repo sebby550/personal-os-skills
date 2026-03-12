@@ -11,7 +11,7 @@ Claude Code skills for Obsidian workflows.
    /plugin marketplace add ArtemXTech/personal-os-skills
    ```
 2. Run `/plugin` in Claude Code
-3. Go to **Discover** tab, find the skill
+3. Go to **Discover** tab, find **personal-os-skills**
 4. Select **Install for you (user scope)**
 5. Restart Claude Code
 
